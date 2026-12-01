@@ -1,4 +1,4 @@
-<?php 
+<?php
 
 // Dados de conexão com o MySQL
 define('DB_HOST', '127.0.0.1');

@@ -1,3 +1,224 @@
-body{
-    background-color: cornsilk;
+
+/* CONFIGURAÇÃO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2eff6;
+    color: #30283a;
+}
+
+/* MENU */
+nav {
+    background-color: #352044;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    border-bottom: 4px solid #9b70bd;
+}
+
+nav a {
+    color: #eee5f5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #cba8e8;
+}
+
+nav form {
+    margin-left: auto;
+}
+
+nav span {
+    color: #eee5f5;
+}
+
+/* CONTEÚDO */
+main {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e3d9eb;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #51336b;
+    font-size: 28px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e9e0ef;
+}
+
+h2 {
+    color: #684487;
+    margin-bottom: 18px;
+}
+
+p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+/* TABELAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #594071;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e8e1ed;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #faf8fc;
+}
+
+tr:hover {
+    background-color: #f0e9f6;
+}
+
+/* ESTOQUE BAIXO */
+tr.baixo td {
+    background-color: #fff0ef;
+    color: #a33b38;
+}
+
+/* LINKS */
+a {
+    color: #754c99;
+}
+
+/* AÇÕES */
+.acoes a {
+    display: inline-block;
+    background-color: #79549a;
+    color: white;
+    padding: 8px 11px;
+    margin: 2px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.acoes a:hover {
+    background-color: #51336b;
+}
+
+.acoes form {
+    display: inline-block;
+}
+
+/* BOTÕES */
+button {
+    background-color: #79549a;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #51336b;
+}
+
+button.perigo {
+    background-color: #bd4545;
+}
+
+button.perigo:hover {
+    background-color: #963333;
+}
+
+/* CAMPOS */
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #d8cce2;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #c4a6dc;
+    border-color: #79549a;
+}
+
+label {
+    font-weight: bold;
+    color: #49345a;
+}
+
+/* AVISOS */
+.aviso {
+    background-color: #eee5f5;
+    color: #51336b;
+    padding: 13px;
+    margin-bottom: 15px;
+    border-left: 4px solid #79549a;
+}
+
+.aviso.erro {
+    background-color: #ffe8e6;
+    color: #a33b38;
+    border-left-color: #bd4545;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #81768b;
+}
+
+/* TELAS MENORES */
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    nav form {
+        margin-left: 0;
+    }
+
+    main {
+        margin: 15px;
+        padding: 18px;
+        overflow-x: auto;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    table {
+        min-width: 600px;
+    }
 }
