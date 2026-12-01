@@ -1,15 +1,14 @@
-<?php 
-require_once __DIR__ . '/includes/init.php'; 
+<?php
+require_once __DIR__ . '/includes/init.php';
 
-$produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchALL();
+$produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchAll();
 
-$titulo = 'Protudos';   
+$titulo = 'produtos';
 
-require_once __DIR__ . '/includes/header.php';
+require_once __DIR__ . '/includes/header.php'
 ?>
 
 <h2>Essa é a página inicial</h2>
-
 <?php if (!$produtos): ?>
     <p>Nenhum produto cadastrado. <a href="produto.php">Cadastre o primeiro</a>.</p>
 <?php else: ?>
@@ -42,7 +41,6 @@ require_once __DIR__ . '/includes/header.php';
         <?php endforeach; ?>
     </table>
 <?php endif; ?>
-
-<?php 
+<?php
 require_once __DIR__ . '/includes/footer.php'
 ?>
